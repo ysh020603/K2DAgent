@@ -1,0 +1,41 @@
+K2DAgent
+Copyright (c) 2026 K2DAgent contributors
+
+This product includes software and data from the following sources.
+
+Sharpy
+https://github.com/DrInfy/sharpy-sc2
+MIT License, Copyright (c) 2019 DrInfy
+See sharpy/LICENSE.
+
+python-sc2 / BurnySc2
+https://github.com/BurnySc2/python-sc2
+MIT License, Copyright (c) 2017 Hannes Karppila
+See python-sc2/LICENSE.
+
+jsonpickle
+BSD License
+See jsonpickle/COPYING.txt.
+
+sc2pathlib
+https://github.com/DrInfy/sc2-pathlib
+MIT License, Copyright (c) 2019 DrInfy
+The Python interface is adapted from sc2-pathlib. This release includes
+a Python implementation in sc2pathlib/sc2pathlib.py and an optional C++
+pathfinder in native_path.cpp. See sc2pathlib/LICENSE.
+
+StarCraft II knowledge snapshot
+data_sc2_260901/ contains unit, building, and upgrade notes derived from
+Liquipedia StarCraft II (https://liquipedia.net/starcraft2/).
+Liquipedia text is licensed under Creative Commons Attribution-ShareAlike 3.0
+Unported (CC BY-SA 3.0): https://creativecommons.org/licenses/by-sa/3.0/
+Each per-entity Markdown note records the source article URL and revision.
+See data_sc2_260901/LICENSE.
+
+StarCraft II maps and the game client are not redistributed in this repository.
+Users must install StarCraft II and the official map packs themselves.
+Linux packages, map packs, and replay packs are covered by the StarCraft II
+AI and Machine Learning License.
+
+StarCraft II is a trademark of Blizzard Entertainment, Inc.
+This project is not affiliated with or endorsed by Blizzard Entertainment.

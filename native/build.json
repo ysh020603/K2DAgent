@@ -1,0 +1,12 @@
+{
+  "source_sha256": "eeb3fde95a0c4e03e9540db92d50fa944f4da6b742719abcdd1e1a6319d9e42c",
+  "binary_sha256": "ce9381838e7b261f911b09f9b00d967354c0fc1a3108de2f3ee1b39b5f2f3321",
+  "flags": [
+    "-O3",
+    "-std=c++17",
+    "-fPIC",
+    "-shared",
+    "-ffp-contract=off"
+  ],
+  "compiler": "g++ (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0"
+}

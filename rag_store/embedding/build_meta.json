@@ -1,0 +1,9 @@
+{
+  "backend": "embedding",
+  "corpus_sha256": "0428a485bd77b3db35181e8f02b2a484336066f299de93fc9af00b4242fd28fe",
+  "chunk_count": 265,
+  "embedding_model": "Qwen3-Embedding-8B",
+  "dimension": 4096,
+  "normalized": true,
+  "protocol": "passive_json_v1"
+}

@@ -1,0 +1,15 @@
+{
+  "protocol": "passive_json_v1",
+  "corpus_sha256": "0428a485bd77b3db35181e8f02b2a484336066f299de93fc9af00b4242fd28fe",
+  "chunk_count": 265,
+  "document_count": 116,
+  "target_tokens": 800,
+  "max_tokens": 1100,
+  "overlap_tokens": 80,
+  "min_tokens_soft": 200,
+  "tokenizer_sha256": "83cdf8c3a34f68862319cb1810ee7b1e2c0a44e0864ae930194ddb76bb7feb8d",
+  "tokens_min": 202,
+  "tokens_p50": 735,
+  "tokens_p95": 840,
+  "tokens_max": 959
+}

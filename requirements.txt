@@ -1,0 +1,15 @@
+s2clientprotocol
+mpyq
+portpicker
+aiohttp
+requests
+numpy
+scipy
+opencv-python-headless
+more-itertools
+six
+protobuf==3.20.3
+loguru
+pytest
+scikit-learn>=1.3,<2
+openai>=1.40,<3

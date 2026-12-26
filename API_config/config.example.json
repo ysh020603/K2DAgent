@@ -1,0 +1,47 @@
+{
+  "llm_agents_pool": {
+    "K2DAgent-Qwen3-1.7B": {
+      "api_url": "http://127.0.0.1:8000/v1",
+      "model_name": "K2DAgent-Qwen3-1.7B",
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "max_tokens": 8192,
+      "is_reasoning": false,
+      "reasoning_extract_mode": "none",
+      "timeout_seconds": 180,
+      "non_reasoning_extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "structured_output_mode": "json_schema"
+    },
+    "K2DAgent-Qwen3-0.6B": {
+      "api_url": "http://127.0.0.1:8000/v1",
+      "model_name": "K2DAgent-Qwen3-0.6B",
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "max_tokens": 8192,
+      "is_reasoning": false,
+      "reasoning_extract_mode": "none",
+      "timeout_seconds": 180,
+      "non_reasoning_extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "structured_output_mode": "json_schema"
+    },
+    "example-chat": {
+      "api_url": "https://api.example.com/v1",
+      "model_name": "vendor-model-name",
+      "temperature": 0.0,
+      "top_p": null,
+      "max_tokens": 8192,
+      "is_reasoning": false,
+      "reasoning_extract_mode": "none",
+      "non_reasoning_extra_body": {},
+      "structured_output_mode": "json_schema"
+    }
+  }
+}

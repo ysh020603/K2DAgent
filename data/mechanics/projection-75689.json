@@ -1,0 +1,582 @@
+{
+  "version": "sc2-75689-multirace-v1",
+  "base_build": 75689,
+  "larva_interval_seconds": 10.714285714285715,
+  "inject_emergence_seconds": 1.6517857142857144,
+  "archon_merge_seconds": 8.571428571428571,
+  "warp_in_seconds": 3.5714285714285716,
+  "warp_cooldowns": {
+    "Zealot": 20.0,
+    "Adept": 20.0,
+    "Stalker": 22.857142857142858,
+    "Sentry": 22.857142857142858,
+    "HighTemplar": 32.142857142857146,
+    "DarkTemplar": 32.142857142857146
+  },
+  "engine_units": {
+    "Adept": {
+      "minerals": 100,
+      "gas": 25,
+      "time": 672.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "TRAIN_ADEPT"
+    },
+    "Archon": {
+      "minerals": 175,
+      "gas": 275,
+      "time": 0.0,
+      "food_required": 4.0,
+      "food_provided": 0.0,
+      "creation_ability": null
+    },
+    "Assimilator": {
+      "minerals": 75,
+      "gas": 0,
+      "time": 480.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_ASSIMILATOR"
+    },
+    "Carrier": {
+      "minerals": 350,
+      "gas": 250,
+      "time": 1440.0,
+      "food_required": 6.0,
+      "food_provided": 0.0,
+      "creation_ability": "STARGATETRAIN_CARRIER"
+    },
+    "Colossus": {
+      "minerals": 300,
+      "gas": 200,
+      "time": 1200.0,
+      "food_required": 6.0,
+      "food_provided": 0.0,
+      "creation_ability": "ROBOTICSFACILITYTRAIN_COLOSSUS"
+    },
+    "CyberneticsCore": {
+      "minerals": 150,
+      "gas": 0,
+      "time": 800.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_CYBERNETICSCORE"
+    },
+    "DarkShrine": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 1600.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_DARKSHRINE"
+    },
+    "DarkTemplar": {
+      "minerals": 125,
+      "gas": 125,
+      "time": 880.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "GATEWAYTRAIN_DARKTEMPLAR"
+    },
+    "Disruptor": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 800.0,
+      "food_required": 3.0,
+      "food_provided": 0.0,
+      "creation_ability": "TRAIN_DISRUPTOR"
+    },
+    "FleetBeacon": {
+      "minerals": 300,
+      "gas": 200,
+      "time": 960.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_FLEETBEACON"
+    },
+    "Forge": {
+      "minerals": 150,
+      "gas": 0,
+      "time": 720.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_FORGE"
+    },
+    "Gateway": {
+      "minerals": 150,
+      "gas": 0,
+      "time": 1040.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_GATEWAY"
+    },
+    "HighTemplar": {
+      "minerals": 50,
+      "gas": 150,
+      "time": 880.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "GATEWAYTRAIN_HIGHTEMPLAR"
+    },
+    "Immortal": {
+      "minerals": 275,
+      "gas": 100,
+      "time": 880.0,
+      "food_required": 4.0,
+      "food_provided": 0.0,
+      "creation_ability": "ROBOTICSFACILITYTRAIN_IMMORTAL"
+    },
+    "Mothership": {
+      "minerals": 400,
+      "gas": 400,
+      "time": 2560.0,
+      "food_required": 8.0,
+      "food_provided": 0.0,
+      "creation_ability": "NEXUSTRAINMOTHERSHIP_MOTHERSHIP"
+    },
+    "Nexus": {
+      "minerals": 400,
+      "gas": 0,
+      "time": 1600.0,
+      "food_required": 0.0,
+      "food_provided": 15.0,
+      "creation_ability": "PROTOSSBUILD_NEXUS"
+    },
+    "Observer": {
+      "minerals": 25,
+      "gas": 75,
+      "time": 480.0,
+      "food_required": 1.0,
+      "food_provided": 0.0,
+      "creation_ability": "ROBOTICSFACILITYTRAIN_OBSERVER"
+    },
+    "Oracle": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 832.0,
+      "food_required": 3.0,
+      "food_provided": 0.0,
+      "creation_ability": "STARGATETRAIN_ORACLE"
+    },
+    "Phoenix": {
+      "minerals": 150,
+      "gas": 100,
+      "time": 560.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "STARGATETRAIN_PHOENIX"
+    },
+    "PhotonCannon": {
+      "minerals": 150,
+      "gas": 0,
+      "time": 640.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_PHOTONCANNON"
+    },
+    "Probe": {
+      "minerals": 50,
+      "gas": 0,
+      "time": 272.0,
+      "food_required": 1.0,
+      "food_provided": 0.0,
+      "creation_ability": "NEXUSTRAIN_PROBE"
+    },
+    "Pylon": {
+      "minerals": 100,
+      "gas": 0,
+      "time": 400.0,
+      "food_required": 0.0,
+      "food_provided": 8.0,
+      "creation_ability": "PROTOSSBUILD_PYLON"
+    },
+    "RoboticsBay": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 1040.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_ROBOTICSBAY"
+    },
+    "RoboticsFacility": {
+      "minerals": 150,
+      "gas": 100,
+      "time": 1040.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_ROBOTICSFACILITY"
+    },
+    "Sentry": {
+      "minerals": 50,
+      "gas": 100,
+      "time": 592.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "GATEWAYTRAIN_SENTRY"
+    },
+    "ShieldBattery": {
+      "minerals": 100,
+      "gas": 0,
+      "time": 640.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "BUILD_SHIELDBATTERY"
+    },
+    "Stalker": {
+      "minerals": 125,
+      "gas": 50,
+      "time": 672.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "GATEWAYTRAIN_STALKER"
+    },
+    "Stargate": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 960.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_STARGATE"
+    },
+    "Tempest": {
+      "minerals": 250,
+      "gas": 175,
+      "time": 960.0,
+      "food_required": 5.0,
+      "food_provided": 0.0,
+      "creation_ability": "STARGATETRAIN_TEMPEST"
+    },
+    "TemplarArchive": {
+      "minerals": 150,
+      "gas": 200,
+      "time": 800.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_TEMPLARARCHIVE"
+    },
+    "TwilightCouncil": {
+      "minerals": 150,
+      "gas": 100,
+      "time": 800.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_TWILIGHTCOUNCIL"
+    },
+    "VoidRay": {
+      "minerals": 250,
+      "gas": 150,
+      "time": 960.0,
+      "food_required": 4.0,
+      "food_provided": 0.0,
+      "creation_ability": "STARGATETRAIN_VOIDRAY"
+    },
+    "WarpPrism": {
+      "minerals": 200,
+      "gas": 0,
+      "time": 800.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "ROBOTICSFACILITYTRAIN_WARPPRISM"
+    },
+    "Zealot": {
+      "minerals": 100,
+      "gas": 0,
+      "time": 608.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "GATEWAYTRAIN_ZEALOT"
+    },
+    "Baneling": {
+      "minerals": 50,
+      "gas": 25,
+      "time": 320.0,
+      "food_required": 0.5,
+      "food_provided": 0.0,
+      "creation_ability": "MORPHZERGLINGTOBANELING_BANELING"
+    },
+    "BanelingNest": {
+      "minerals": 150,
+      "gas": 50,
+      "time": 960.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_BANELINGNEST"
+    },
+    "BroodLord": {
+      "minerals": 300,
+      "gas": 250,
+      "time": 541.34765625,
+      "food_required": 4.0,
+      "food_provided": 0.0,
+      "creation_ability": "MORPHTOBROODLORD_BROODLORD"
+    },
+    "Corruptor": {
+      "minerals": 150,
+      "gas": 100,
+      "time": 640.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_CORRUPTOR"
+    },
+    "Drone": {
+      "minerals": 50,
+      "gas": 0,
+      "time": 272.0,
+      "food_required": 1.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_DRONE"
+    },
+    "EvolutionChamber": {
+      "minerals": 125,
+      "gas": 0,
+      "time": 560.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_EVOLUTIONCHAMBER"
+    },
+    "Extractor": {
+      "minerals": 75,
+      "gas": 0,
+      "time": 480.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_EXTRACTOR"
+    },
+    "GreaterSpire": {
+      "minerals": 350,
+      "gas": 350,
+      "time": 1600.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "UPGRADETOGREATERSPIRE_GREATERSPIRE"
+    },
+    "Hatchery": {
+      "minerals": 350,
+      "gas": 0,
+      "time": 1600.0,
+      "food_required": 0.0,
+      "food_provided": 6.0,
+      "creation_ability": "ZERGBUILD_HATCHERY"
+    },
+    "Hive": {
+      "minerals": 700,
+      "gas": 250,
+      "time": 1600.0,
+      "food_required": 0.0,
+      "food_provided": 6.0,
+      "creation_ability": "UPGRADETOHIVE_HIVE"
+    },
+    "Hydralisk": {
+      "minerals": 100,
+      "gas": 50,
+      "time": 528.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_HYDRALISK"
+    },
+    "HydraliskDen": {
+      "minerals": 150,
+      "gas": 100,
+      "time": 640.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_HYDRALISKDEN"
+    },
+    "InfestationPit": {
+      "minerals": 150,
+      "gas": 100,
+      "time": 800.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_INFESTATIONPIT"
+    },
+    "Infestor": {
+      "minerals": 100,
+      "gas": 150,
+      "time": 800.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_INFESTOR"
+    },
+    "Lair": {
+      "minerals": 500,
+      "gas": 100,
+      "time": 1280.0,
+      "food_required": 0.0,
+      "food_provided": 6.0,
+      "creation_ability": "UPGRADETOLAIR_LAIR"
+    },
+    "LurkerDenMP": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 1920.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "BUILD_LURKERDEN"
+    },
+    "LurkerMP": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 553.328125,
+      "food_required": 3.0,
+      "food_provided": 0.0,
+      "creation_ability": "MORPH_LURKER"
+    },
+    "Mutalisk": {
+      "minerals": 100,
+      "gas": 100,
+      "time": 528.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_MUTALISK"
+    },
+    "NydusNetwork": {
+      "minerals": 200,
+      "gas": 150,
+      "time": 800.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_NYDUSNETWORK"
+    },
+    "Overlord": {
+      "minerals": 100,
+      "gas": 0,
+      "time": 400.0,
+      "food_required": 0.0,
+      "food_provided": 8.0,
+      "creation_ability": "LARVATRAIN_OVERLORD"
+    },
+    "OverlordTransport": {
+      "minerals": 100,
+      "gas": 0,
+      "time": 266.6796875,
+      "food_required": 0.0,
+      "food_provided": 8.0,
+      "creation_ability": "MORPH_OVERLORDTRANSPORT"
+    },
+    "Overseer": {
+      "minerals": 150,
+      "gas": 50,
+      "time": 266.6796875,
+      "food_required": 0.0,
+      "food_provided": 8.0,
+      "creation_ability": "MORPH_OVERSEER"
+    },
+    "Queen": {
+      "minerals": 150,
+      "gas": 0,
+      "time": 800.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "TRAINQUEEN_QUEEN"
+    },
+    "Ravager": {
+      "minerals": 100,
+      "gas": 100,
+      "time": 196.0,
+      "food_required": 3.0,
+      "food_provided": 0.0,
+      "creation_ability": "MORPHTORAVAGER_RAVAGER"
+    },
+    "Roach": {
+      "minerals": 75,
+      "gas": 25,
+      "time": 432.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_ROACH"
+    },
+    "RoachWarren": {
+      "minerals": 200,
+      "gas": 0,
+      "time": 880.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_ROACHWARREN"
+    },
+    "SpawningPool": {
+      "minerals": 250,
+      "gas": 0,
+      "time": 1040.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_SPAWNINGPOOL"
+    },
+    "SpineCrawler": {
+      "minerals": 150,
+      "gas": 0,
+      "time": 800.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_SPINECRAWLER"
+    },
+    "Spire": {
+      "minerals": 250,
+      "gas": 200,
+      "time": 1600.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_SPIRE"
+    },
+    "SporeCrawler": {
+      "minerals": 125,
+      "gas": 0,
+      "time": 480.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_SPORECRAWLER"
+    },
+    "SwarmHostMP": {
+      "minerals": 100,
+      "gas": 75,
+      "time": 640.0,
+      "food_required": 3.0,
+      "food_provided": 0.0,
+      "creation_ability": "TRAIN_SWARMHOST"
+    },
+    "Ultralisk": {
+      "minerals": 300,
+      "gas": 200,
+      "time": 880.0,
+      "food_required": 6.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_ULTRALISK"
+    },
+    "UltraliskCavern": {
+      "minerals": 200,
+      "gas": 200,
+      "time": 1040.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_ULTRALISKCAVERN"
+    },
+    "Viper": {
+      "minerals": 100,
+      "gas": 200,
+      "time": 640.0,
+      "food_required": 3.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_VIPER"
+    },
+    "Zergling": {
+      "minerals": 25,
+      "gas": 0,
+      "time": 384.0,
+      "food_required": 0.5,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_ZERGLING"
+    }
+  },
+  "evidence": [
+    "engine-75689.json",
+    "larva-probe.json",
+    "larva-injection-probe.json",
+    "protoss-probe.json",
+    "protoss-sentry-probe.json"
+  ],
+  "limits": [
+    "Warp-in uses measured 80-loop duration near ready production anchors; observed placement, path and merge travel remain approximate",
+    "natural larva phase unavailable: use full interval from current decision",
+    "no future injected larva or Chrono Boost"
+  ]
+}

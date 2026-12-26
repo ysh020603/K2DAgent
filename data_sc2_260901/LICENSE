@@ -1,0 +1,17 @@
+The Markdown corpus in markdown/ and the descriptive text derived from it
+are based on Liquipedia StarCraft II articles:
+
+https://liquipedia.net/starcraft2/
+
+Liquipedia text is available under the Creative Commons
+Attribution-ShareAlike 3.0 Unported license:
+
+https://creativecommons.org/licenses/by-sa/3.0/
+
+You may reuse and adapt this text if you credit Liquipedia, keep the source
+article links, and license the adapted text under CC BY-SA 3.0 or a
+compatible license.
+
+Structured numeric fields in data_base_sc2_260901.json describe StarCraft II
+game statistics used by the agent. StarCraft II is a trademark of Blizzard
+Entertainment, Inc.

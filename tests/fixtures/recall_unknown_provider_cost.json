@@ -1,0 +1,549 @@
+{
+  "source_batch": "passive_v6_easy_medium20_qwen35_9b_recall_run049_a1",
+  "cycle": 17,
+  "observation": {
+    "time_seconds": 634.8,
+    "economy": {
+      "minerals": 2860,
+      "vespene": 0,
+      "supply_used": 78,
+      "supply_cap": 79,
+      "supply_left": 1,
+      "supply_workers": 51,
+      "supply_army": 26,
+      "minerals_per_min": 1770.0,
+      "vespene_per_min": 0.0,
+      "ideal_worker_count": 8,
+      "spent_minerals": 6550,
+      "spent_vespene": 0,
+      "collected_minerals": 9360,
+      "collected_vespene": 0
+    },
+    "own_completed": {
+      "PROBE": 51,
+      "PYLON": 8,
+      "ZEALOT": 12,
+      "CYBERNETICSCORE": 1,
+      "GATEWAY": 3,
+      "NEXUS": 1
+    },
+    "own_under_construction": {},
+    "own_active_queues": {
+      "Training ZEALOT": 4,
+      "Training PROBE": 4
+    },
+    "own_workers_en_route": {},
+    "own_count_changes": {
+      "PROBE": 2,
+      "PYLON": 1,
+      "ZEALOT": 1,
+      "Training ZEALOT": -2,
+      "Training PROBE": 1
+    },
+    "enemy_observed": {
+      "PYLON": 1,
+      "GATEWAY": 1,
+      "NEXUS": 1,
+      "PROBE": 19,
+      "ASSIMILATOR": 2,
+      "CYBERNETICSCORE": 1,
+      "ZEALOT": 2,
+      "ADEPT": 2,
+      "STALKER": 3,
+      "OBSERVER": 2,
+      "SENTRY": 3
+    },
+    "enemy_current_visible": {
+      "ADEPT": 2,
+      "ASSIMILATOR": 2,
+      "CYBERNETICSCORE": 1,
+      "GATEWAY": 1,
+      "NEXUS": 1,
+      "OBSERVER": 1,
+      "PROBE": 1,
+      "PYLON": 1,
+      "SENTRY": 3,
+      "STALKER": 3,
+      "ZEALOT": 2
+    },
+    "enemy_count_changes": {
+      "ZEALOT": 2,
+      "ADEPT": 2,
+      "STALKER": 3,
+      "OBSERVER": 1,
+      "SENTRY": 3
+    },
+    "enemy_history": {
+      "PYLON": {
+        "first_seen": 56.2,
+        "last_seen": 1040.2,
+        "max_count": 1,
+        "current_count": 1,
+        "delta": 0
+      },
+      "GATEWAY": {
+        "first_seen": 56.2,
+        "last_seen": 1040.2,
+        "max_count": 1,
+        "current_count": 1,
+        "delta": 0
+      },
+      "NEXUS": {
+        "first_seen": 56.2,
+        "last_seen": 1040.2,
+        "max_count": 1,
+        "current_count": 1,
+        "delta": 0
+      },
+      "PROBE": {
+        "first_seen": 56.2,
+        "last_seen": 1040.2,
+        "max_count": 19,
+        "current_count": 19,
+        "delta": 0
+      },
+      "ASSIMILATOR": {
+        "first_seen": 116.5,
+        "last_seen": 1040.2,
+        "max_count": 2,
+        "current_count": 2,
+        "delta": 0
+      },
+      "CYBERNETICSCORE": {
+        "first_seen": 153.1,
+        "last_seen": 1040.2,
+        "max_count": 1,
+        "current_count": 1,
+        "delta": 0
+      },
+      "ZEALOT": {
+        "first_seen": 153.1,
+        "last_seen": 919.6,
+        "max_count": 2,
+        "current_count": 1,
+        "delta": 1
+      },
+      "ADEPT": {
+        "first_seen": 198.2,
+        "last_seen": 711.6,
+        "max_count": 2,
+        "current_count": 1,
+        "delta": 0
+      },
+      "OBSERVER": {
+        "first_seen": 514.3,
+        "last_seen": 1040.2,
+        "max_count": 3,
+        "current_count": 3,
+        "delta": 0
+      },
+      "STALKER": {
+        "first_seen": 634.8,
+        "last_seen": 1040.2,
+        "max_count": 3,
+        "current_count": 2,
+        "delta": 0
+      },
+      "SENTRY": {
+        "first_seen": 634.8,
+        "last_seen": 1040.2,
+        "max_count": 3,
+        "current_count": 2,
+        "delta": 0
+      }
+    },
+    "enemy_visible_build_progress": [
+      {
+        "name": "ADEPT",
+        "count": 2,
+        "min_build_progress": 1.0,
+        "max_build_progress": 1.0
+      },
+      {
+        "name": "ASSIMILATOR",
+        "count": 2,
+        "min_build_progress": 1.0,
+        "max_build_progress": 1.0
+      },
+      {
+        "name": "CYBERNETICSCORE",
+        "count": 1,
+        "min_build_progress": 1.0,
+        "max_build_progress": 1.0
+      },
+      {
+        "name": "GATEWAY",
+        "count": 1,
+        "min_build_progress": 1.0,
+        "max_build_progress": 1.0
+      },
+      {
+        "name": "NEXUS",
+        "count": 1,
+        "min_build_progress": 1.0,
+        "max_build_progress": 1.0
+      },
+      {
+        "name": "OBSERVER",
+        "count": 1,
+        "min_build_progress": 0.0,
+        "max_build_progress": 0.0
+      },
+      {
+        "name": "PROBE",
+        "count": 1,
+        "min_build_progress": 1.0,
+        "max_build_progress": 1.0
+      },
+      {
+        "name": "PYLON",
+        "count": 1,
+        "min_build_progress": 1.0,
+        "max_build_progress": 1.0
+      },
+      {
+        "name": "SENTRY",
+        "count": 3,
+        "min_build_progress": 1.0,
+        "max_build_progress": 1.0
+      },
+      {
+        "name": "STALKER",
+        "count": 3,
+        "min_build_progress": 1.0,
+        "max_build_progress": 1.0
+      },
+      {
+        "name": "ZEALOT",
+        "count": 2,
+        "min_build_progress": 1.0,
+        "max_build_progress": 1.0
+      }
+    ],
+    "enemy_observation_age_seconds": 0.0,
+    "map_control": {
+      "own_bases": 1,
+      "known_enemy_bases": 1,
+      "neutral_expansions": 14
+    },
+    "combat": {
+      "advantage_predicted": "ClearDisadvantage",
+      "army_advantage": "Even",
+      "income_advantage": "SmallAdvantage",
+      "our_army_power": 22.2,
+      "enemy_army_power": 22,
+      "enemy_air": "NoAir",
+      "own_lost_minerals": 1400,
+      "own_lost_gas": 0,
+      "enemy_lost_minerals": 950,
+      "enemy_lost_gas": 225,
+      "automated_attack_selection": {
+        "available": true,
+        "eligible_unit_counts": {
+          "ZEALOT": 12
+        },
+        "excluded_nonworker_unit_counts": {},
+        "eligible_power_before_role_reservations": 22.17,
+        "meaning": "The shared automatic attack script does not send excluded units to attack. Total army power may include them. Defensive/reserved roles may further reduce available attackers."
+      }
+    },
+    "memory_flags": {
+      "is_rushing": false,
+      "rush_build": "Macro",
+      "macro_build": "StandardMacro",
+      "enemy_cloak_threat": false,
+      "has_proxy_buildings": false,
+      "remembered_enemy_units": 1
+    },
+    "upgrades": [],
+    "previous_suggestion": {},
+    "own_race": "protoss",
+    "enemy_race": "protoss",
+    "dataagent_variant": "recall",
+    "uncommitted_macro_queue": [
+      "Zealot",
+      "Zealot",
+      "Zealot",
+      "Zealot"
+    ],
+    "execution_feedback": [
+      {
+        "name": "Zealot",
+        "state": "PENDING",
+        "note": "",
+        "wait_since": null
+      },
+      {
+        "name": "Zealot",
+        "state": "PENDING",
+        "note": "",
+        "wait_since": null
+      },
+      {
+        "name": "Zealot",
+        "state": "PENDING",
+        "note": "",
+        "wait_since": null
+      },
+      {
+        "name": "Zealot",
+        "state": "WAITING",
+        "note": "waiting: supply",
+        "wait_since": 629.9107142857143
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "task_id": "development1",
+      "name": "Pylon",
+      "count": 1,
+      "priority": 5,
+      "purpose": "Increase supply capacity from 79 to 81 to unblock the queued Zealot production.",
+      "evidence_refs": [
+        "obs:supply_used",
+        "obs:supply_cap",
+        "obs:supply_left"
+      ],
+      "branch": "development"
+    },
+    {
+      "task_id": "development2",
+      "name": "Probe",
+      "count": 4,
+      "priority": 5,
+      "purpose": "Maintain high mineral income (1770/min) and provide workers to resolve supply constraints.",
+      "evidence_refs": [
+        "obs:minerals_per_min",
+        "obs:ideal_worker_count",
+        "obs:supply_workers"
+      ],
+      "branch": "development"
+    },
+    {
+      "task_id": "development3",
+      "name": "Zealot",
+      "count": 4,
+      "priority": 4,
+      "purpose": "Complete the pending Zealot queue once the Pylon increases supply capacity.",
+      "evidence_refs": [
+        "obs:unstarted_queue_feedback",
+        "obs:Zealot Production Constraint"
+      ],
+      "branch": "development"
+    },
+    {
+      "task_id": "enemy1",
+      "name": "Gateway",
+      "count": 1,
+      "priority": 5,
+      "purpose": "Resolve supply blockage (78/79) to unqueue 4 pending Zealots and increase army production rate.",
+      "evidence_refs": [
+        "obs:supply_used",
+        "obs:supply_cap",
+        "obs:unstarted_queue_feedback"
+      ],
+      "branch": "enemy"
+    }
+  ],
+  "facts": [
+    {
+      "name": "Pylon",
+      "ref": "recall:ordering:1",
+      "fact": "Provides +2 supply capacity; costs 50 minerals, 0 gas.",
+      "confidence": "high",
+      "population": {
+        "consume_per_command": 0,
+        "capacity_gain_on_completion": 2,
+        "release_on_issue": null,
+        "provenance": "unverified_llm_recall"
+      },
+      "cost": {
+        "minerals": 50,
+        "gas": 0,
+        "supply": 0
+      },
+      "requirements": [
+        {
+          "entity": "Nexus"
+        }
+      ],
+      "requirements_known": true
+    },
+    {
+      "name": "Probe",
+      "ref": "recall:ordering:2",
+      "fact": "Worker unit providing income; costs 50 minerals, 0 gas.",
+      "confidence": "high",
+      "population": {
+        "consume_per_command": 1,
+        "capacity_gain_on_completion": 0,
+        "release_on_issue": null,
+        "provenance": "unverified_llm_recall"
+      },
+      "cost": {
+        "minerals": 50,
+        "gas": 0,
+        "supply": 1
+      },
+      "requirements": [
+        {
+          "entity": "Nexus"
+        }
+      ],
+      "requirements_known": true
+    },
+    {
+      "name": "Zealot",
+      "ref": "recall:ordering:3",
+      "fact": "Ground combat unit; costs 50 minerals, 0 gas.",
+      "confidence": "high",
+      "population": {
+        "consume_per_command": 1,
+        "capacity_gain_on_completion": 0,
+        "release_on_issue": null,
+        "provenance": "unverified_llm_recall"
+      },
+      "cost": {
+        "minerals": 50,
+        "gas": 0,
+        "supply": 1
+      },
+      "requirements": [
+        {
+          "entity": "Gateway"
+        }
+      ],
+      "requirements_known": true
+    },
+    {
+      "name": "Zealot",
+      "ref": "recall:ordering:4",
+      "fact": "Requires 1 supply slot per unit to be produced.",
+      "confidence": "high",
+      "population": {
+        "consume_per_command": 1,
+        "capacity_gain_on_completion": 0,
+        "release_on_issue": null,
+        "provenance": "unverified_llm_recall"
+      },
+      "cost": {
+        "minerals": null,
+        "gas": null,
+        "supply": 1
+      },
+      "requirements": [
+        {
+          "entity": "Gateway"
+        }
+      ],
+      "requirements_known": true
+    },
+    {
+      "name": "Pylon",
+      "ref": "recall:ordering:5",
+      "fact": "Required to unblock Zealot production due to supply cap.",
+      "confidence": "high",
+      "population": {
+        "consume_per_command": 0,
+        "capacity_gain_on_completion": 2,
+        "release_on_issue": null,
+        "provenance": "unverified_llm_recall"
+      },
+      "cost": {
+        "minerals": null,
+        "gas": null,
+        "supply": 0
+      },
+      "requirements": [
+        {
+          "entity": "Nexus"
+        }
+      ],
+      "requirements_known": true
+    }
+  ],
+  "recalled": {
+    "facts": [
+      {
+        "name": "Pylon",
+        "fact": "Provides +2 supply capacity; costs 50 minerals, 0 gas.",
+        "confidence": "high",
+        "population": {
+          "consume_per_command": 0,
+          "capacity_gain_on_completion": 2,
+          "release_on_issue": null
+        },
+        "minerals": 50,
+        "gas": 0,
+        "requires": [
+          "Nexus"
+        ]
+      },
+      {
+        "name": "Probe",
+        "fact": "Worker unit providing income; costs 50 minerals, 0 gas.",
+        "confidence": "high",
+        "population": {
+          "consume_per_command": 1,
+          "capacity_gain_on_completion": 0,
+          "release_on_issue": null
+        },
+        "minerals": 50,
+        "gas": 0,
+        "requires": [
+          "Nexus"
+        ]
+      },
+      {
+        "name": "Zealot",
+        "fact": "Ground combat unit; costs 50 minerals, 0 gas.",
+        "confidence": "high",
+        "population": {
+          "consume_per_command": 1,
+          "capacity_gain_on_completion": 0,
+          "release_on_issue": null
+        },
+        "minerals": 50,
+        "gas": 0,
+        "requires": [
+          "Gateway"
+        ]
+      },
+      {
+        "name": "Zealot",
+        "fact": "Requires 1 supply slot per unit to be produced.",
+        "confidence": "high",
+        "population": {
+          "consume_per_command": 1,
+          "capacity_gain_on_completion": 0,
+          "release_on_issue": null
+        },
+        "minerals": null,
+        "gas": null,
+        "requires": [
+          "Gateway"
+        ]
+      },
+      {
+        "name": "Pylon",
+        "fact": "Required to unblock Zealot production due to supply cap.",
+        "confidence": "high",
+        "population": {
+          "consume_per_command": 0,
+          "capacity_gain_on_completion": 2,
+          "release_on_issue": null
+        },
+        "minerals": null,
+        "gas": null,
+        "requires": [
+          "Nexus"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "Exact current supply usage of committed units is inferred from queue state.",
+      "No vespene geysers are currently assigned or visible in the immediate production context."
+    ]
+  }
+}

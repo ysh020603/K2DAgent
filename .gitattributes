@@ -1,0 +1,10 @@
+# Release checksums use LF on every checkout, including core.autocrlf=true.
+* text=auto eol=lf
+*.sh text eol=lf
+*.so binary
+*.pyd binary
+*.pkl binary
+*.npy binary
+*.gz binary
+*.png binary
+*.jpg binary

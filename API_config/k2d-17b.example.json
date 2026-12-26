@@ -1,0 +1,19 @@
+{
+  "llm_agents_pool": {
+    "K2DAgent-Qwen3-1.7B": {
+      "model_name": "K2DAgent-Qwen3-1.7B",
+      "api_url": "http://127.0.0.1:8000/v1",
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "is_reasoning": false,
+      "context_limit": 32768,
+      "timeout_seconds": 180,
+      "non_reasoning_extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "structured_output_mode": "json_schema"
+    }
+  }
+}

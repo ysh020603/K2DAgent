@@ -1,0 +1,5 @@
+# Separate retrieval environment
+hipporag @ git+https://github.com/OSU-NLP-Group/HippoRAG.git@d5c8329422e0a0b834a15874545cb6a74b4f9b26
+tokenizers>=0.19
+fastapi
+uvicorn

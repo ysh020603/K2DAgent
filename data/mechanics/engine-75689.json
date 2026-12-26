@@ -1,0 +1,3872 @@
+{
+  "base_build": 75689,
+  "facts": {
+    "TRAIN_ADEPT": {
+      "race": "protoss",
+      "name": "Adept",
+      "mode": "train",
+      "executors": [
+        "Gateway"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 25,
+        "supply": 2.0,
+        "time": 672.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 25,
+        "time": 672.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 25,
+        "time": 672.0
+      }
+    },
+    "TRAINWARP_ADEPT": {
+      "race": "protoss",
+      "name": "Adept",
+      "mode": "warp_in",
+      "executors": [
+        "WarpGate"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 25,
+        "supply": 2.0,
+        "time": 672.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": null,
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 25,
+        "time": 672.0
+      }
+    },
+    "MORPH_ARCHON": {
+      "race": "protoss",
+      "name": "Archon",
+      "mode": "paired_morph",
+      "executors": [
+        "DarkTemplar",
+        "HighTemplar"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 0,
+        "gas": 0,
+        "supply": 0,
+        "time": 0.0
+      },
+      "engine_ability_cost": null,
+      "raw_cost": {
+        "minerals": 175,
+        "gas": 275,
+        "time": 0.0
+      }
+    },
+    "PROTOSSBUILD_ASSIMILATOR": {
+      "race": "protoss",
+      "name": "Assimilator",
+      "mode": "gas",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 75,
+        "gas": 0,
+        "supply": 0.0,
+        "time": 480.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 75,
+        "gas": 0,
+        "time": 480.0
+      },
+      "raw_cost": {
+        "minerals": 75,
+        "gas": 0,
+        "time": 480.0
+      }
+    },
+    "STARGATETRAIN_CARRIER": {
+      "race": "protoss",
+      "name": "Carrier",
+      "mode": "train",
+      "executors": [
+        "Stargate"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 350,
+        "gas": 250,
+        "supply": 6.0,
+        "time": 1440.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 350,
+        "gas": 250,
+        "time": 1440.0
+      },
+      "raw_cost": {
+        "minerals": 350,
+        "gas": 250,
+        "time": 1440.0
+      }
+    },
+    "ROBOTICSFACILITYTRAIN_COLOSSUS": {
+      "race": "protoss",
+      "name": "Colossus",
+      "mode": "train",
+      "executors": [
+        "RoboticsFacility"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 300,
+        "gas": 200,
+        "supply": 6.0,
+        "time": 1200.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 300,
+        "gas": 200,
+        "time": 1200.0
+      },
+      "raw_cost": {
+        "minerals": 300,
+        "gas": 200,
+        "time": 1200.0
+      }
+    },
+    "PROTOSSBUILD_CYBERNETICSCORE": {
+      "race": "protoss",
+      "name": "CyberneticsCore",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "supply": 0.0,
+        "time": 800.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "time": 800.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "time": 800.0
+      }
+    },
+    "PROTOSSBUILD_DARKSHRINE": {
+      "race": "protoss",
+      "name": "DarkShrine",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0.0,
+        "time": 1600.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1600.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1600.0
+      }
+    },
+    "GATEWAYTRAIN_DARKTEMPLAR": {
+      "race": "protoss",
+      "name": "DarkTemplar",
+      "mode": "train",
+      "executors": [
+        "Gateway"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 125,
+        "gas": 125,
+        "supply": 2.0,
+        "time": 880.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 125,
+        "gas": 125,
+        "time": 880.0
+      },
+      "raw_cost": {
+        "minerals": 125,
+        "gas": 125,
+        "time": 880.0
+      }
+    },
+    "WARPGATETRAIN_DARKTEMPLAR": {
+      "race": "protoss",
+      "name": "DarkTemplar",
+      "mode": "warp_in",
+      "executors": [
+        "WarpGate"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 125,
+        "gas": 125,
+        "supply": 2.0,
+        "time": 880.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": null,
+      "raw_cost": {
+        "minerals": 125,
+        "gas": 125,
+        "time": 880.0
+      }
+    },
+    "TRAIN_DISRUPTOR": {
+      "race": "protoss",
+      "name": "Disruptor",
+      "mode": "train",
+      "executors": [
+        "RoboticsFacility"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 4.0,
+        "time": 800.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 800.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 800.0
+      }
+    },
+    "PROTOSSBUILD_FLEETBEACON": {
+      "race": "protoss",
+      "name": "FleetBeacon",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 300,
+        "gas": 200,
+        "supply": 0.0,
+        "time": 960.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 300,
+        "gas": 200,
+        "time": 960.0
+      },
+      "raw_cost": {
+        "minerals": 300,
+        "gas": 200,
+        "time": 960.0
+      }
+    },
+    "PROTOSSBUILD_FORGE": {
+      "race": "protoss",
+      "name": "Forge",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "supply": 0.0,
+        "time": 720.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "time": 720.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "time": 720.0
+      }
+    },
+    "PROTOSSBUILD_GATEWAY": {
+      "race": "protoss",
+      "name": "Gateway",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "supply": 0.0,
+        "time": 1040.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "time": 1040.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "time": 1040.0
+      }
+    },
+    "GATEWAYTRAIN_HIGHTEMPLAR": {
+      "race": "protoss",
+      "name": "HighTemplar",
+      "mode": "train",
+      "executors": [
+        "Gateway"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 50,
+        "gas": 150,
+        "supply": 2.0,
+        "time": 880.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 50,
+        "gas": 150,
+        "time": 880.0
+      },
+      "raw_cost": {
+        "minerals": 50,
+        "gas": 150,
+        "time": 880.0
+      }
+    },
+    "WARPGATETRAIN_HIGHTEMPLAR": {
+      "race": "protoss",
+      "name": "HighTemplar",
+      "mode": "warp_in",
+      "executors": [
+        "WarpGate"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 50,
+        "gas": 150,
+        "supply": 2.0,
+        "time": 880.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": null,
+      "raw_cost": {
+        "minerals": 50,
+        "gas": 150,
+        "time": 880.0
+      }
+    },
+    "ROBOTICSFACILITYTRAIN_IMMORTAL": {
+      "race": "protoss",
+      "name": "Immortal",
+      "mode": "train",
+      "executors": [
+        "RoboticsFacility"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 250,
+        "gas": 100,
+        "supply": 4.0,
+        "time": 880.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 275,
+        "gas": 100,
+        "time": 880.0
+      },
+      "raw_cost": {
+        "minerals": 275,
+        "gas": 100,
+        "time": 880.0
+      }
+    },
+    "NEXUSTRAINMOTHERSHIP_MOTHERSHIP": {
+      "race": "protoss",
+      "name": "Mothership",
+      "mode": "train",
+      "executors": [
+        "Nexus"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 400,
+        "gas": 400,
+        "supply": 8.0,
+        "time": 2000.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 400,
+        "gas": 400,
+        "time": 2560.0
+      },
+      "raw_cost": {
+        "minerals": 400,
+        "gas": 400,
+        "time": 2560.0
+      }
+    },
+    "PROTOSSBUILD_NEXUS": {
+      "race": "protoss",
+      "name": "Nexus",
+      "mode": "expand",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 400,
+        "gas": 0,
+        "supply": -15.0,
+        "time": 1600.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 400,
+        "gas": 0,
+        "time": 1600.0
+      },
+      "raw_cost": {
+        "minerals": 400,
+        "gas": 0,
+        "time": 1600.0
+      }
+    },
+    "ROBOTICSFACILITYTRAIN_OBSERVER": {
+      "race": "protoss",
+      "name": "Observer",
+      "mode": "train",
+      "executors": [
+        "RoboticsFacility"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 25,
+        "gas": 75,
+        "supply": 1.0,
+        "time": 400.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 25,
+        "gas": 75,
+        "time": 480.0
+      },
+      "raw_cost": {
+        "minerals": 25,
+        "gas": 75,
+        "time": 480.0
+      }
+    },
+    "STARGATETRAIN_ORACLE": {
+      "race": "protoss",
+      "name": "Oracle",
+      "mode": "train",
+      "executors": [
+        "Stargate"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 3.0,
+        "time": 832.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 832.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 832.0
+      }
+    },
+    "STARGATETRAIN_PHOENIX": {
+      "race": "protoss",
+      "name": "Phoenix",
+      "mode": "train",
+      "executors": [
+        "Stargate"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "supply": 2.0,
+        "time": 560.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "time": 560.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "time": 560.0
+      }
+    },
+    "PROTOSSBUILD_PHOTONCANNON": {
+      "race": "protoss",
+      "name": "PhotonCannon",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "supply": 0.0,
+        "time": 640.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "time": 640.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "time": 640.0
+      }
+    },
+    "NEXUSTRAIN_PROBE": {
+      "race": "protoss",
+      "name": "Probe",
+      "mode": "train",
+      "executors": [
+        "Nexus"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 50,
+        "gas": 0,
+        "supply": 1.0,
+        "time": 272.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 50,
+        "gas": 0,
+        "time": 272.0
+      },
+      "raw_cost": {
+        "minerals": 50,
+        "gas": 0,
+        "time": 272.0
+      }
+    },
+    "PROTOSSBUILD_PYLON": {
+      "race": "protoss",
+      "name": "Pylon",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "supply": -8.0,
+        "time": 400.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "time": 400.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "time": 400.0
+      }
+    },
+    "PROTOSSBUILD_ROBOTICSBAY": {
+      "race": "protoss",
+      "name": "RoboticsBay",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0.0,
+        "time": 1040.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1040.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1040.0
+      }
+    },
+    "PROTOSSBUILD_ROBOTICSFACILITY": {
+      "race": "protoss",
+      "name": "RoboticsFacility",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "supply": 0.0,
+        "time": 1040.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "time": 1040.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "time": 1040.0
+      }
+    },
+    "GATEWAYTRAIN_SENTRY": {
+      "race": "protoss",
+      "name": "Sentry",
+      "mode": "train",
+      "executors": [
+        "Gateway"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 50,
+        "gas": 100,
+        "supply": 2.0,
+        "time": 512.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 50,
+        "gas": 100,
+        "time": 592.0
+      },
+      "raw_cost": {
+        "minerals": 50,
+        "gas": 100,
+        "time": 592.0
+      }
+    },
+    "WARPGATETRAIN_SENTRY": {
+      "race": "protoss",
+      "name": "Sentry",
+      "mode": "warp_in",
+      "executors": [
+        "WarpGate"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 50,
+        "gas": 100,
+        "supply": 2.0,
+        "time": 512.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": null,
+      "raw_cost": {
+        "minerals": 50,
+        "gas": 100,
+        "time": 592.0
+      }
+    },
+    "BUILD_SHIELDBATTERY": {
+      "race": "protoss",
+      "name": "ShieldBattery",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "supply": 0.0,
+        "time": 640.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "time": 640.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "time": 640.0
+      }
+    },
+    "GATEWAYTRAIN_STALKER": {
+      "race": "protoss",
+      "name": "Stalker",
+      "mode": "train",
+      "executors": [
+        "Gateway"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 125,
+        "gas": 50,
+        "supply": 2.0,
+        "time": 608.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 125,
+        "gas": 50,
+        "time": 672.0
+      },
+      "raw_cost": {
+        "minerals": 125,
+        "gas": 50,
+        "time": 672.0
+      }
+    },
+    "WARPGATETRAIN_STALKER": {
+      "race": "protoss",
+      "name": "Stalker",
+      "mode": "warp_in",
+      "executors": [
+        "WarpGate"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 125,
+        "gas": 50,
+        "supply": 2.0,
+        "time": 608.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": null,
+      "raw_cost": {
+        "minerals": 125,
+        "gas": 50,
+        "time": 672.0
+      }
+    },
+    "PROTOSSBUILD_STARGATE": {
+      "race": "protoss",
+      "name": "Stargate",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0.0,
+        "time": 960.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 960.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 960.0
+      }
+    },
+    "STARGATETRAIN_TEMPEST": {
+      "race": "protoss",
+      "name": "Tempest",
+      "mode": "train",
+      "executors": [
+        "Stargate"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 250,
+        "gas": 175,
+        "supply": 4.0,
+        "time": 960.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 250,
+        "gas": 175,
+        "time": 960.0
+      },
+      "raw_cost": {
+        "minerals": 250,
+        "gas": 175,
+        "time": 960.0
+      }
+    },
+    "PROTOSSBUILD_TEMPLARARCHIVE": {
+      "race": "protoss",
+      "name": "TemplarArchive",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 200,
+        "supply": 0.0,
+        "time": 800.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 200,
+        "time": 800.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 200,
+        "time": 800.0
+      }
+    },
+    "PROTOSSBUILD_TWILIGHTCOUNCIL": {
+      "race": "protoss",
+      "name": "TwilightCouncil",
+      "mode": "worker_build",
+      "executors": [
+        "Probe"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "supply": 0.0,
+        "time": 800.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "time": 800.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "time": 800.0
+      }
+    },
+    "STARGATETRAIN_VOIDRAY": {
+      "race": "protoss",
+      "name": "VoidRay",
+      "mode": "train",
+      "executors": [
+        "Stargate"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 250,
+        "gas": 150,
+        "supply": 4.0,
+        "time": 963.19921875,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 250,
+        "gas": 150,
+        "time": 960.0
+      },
+      "raw_cost": {
+        "minerals": 250,
+        "gas": 150,
+        "time": 960.0
+      }
+    },
+    "ROBOTICSFACILITYTRAIN_WARPPRISM": {
+      "race": "protoss",
+      "name": "WarpPrism",
+      "mode": "train",
+      "executors": [
+        "RoboticsFacility"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 250,
+        "gas": 0,
+        "supply": 2.0,
+        "time": 800.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 200,
+        "gas": 0,
+        "time": 800.0
+      },
+      "raw_cost": {
+        "minerals": 200,
+        "gas": 0,
+        "time": 800.0
+      }
+    },
+    "GATEWAYTRAIN_ZEALOT": {
+      "race": "protoss",
+      "name": "Zealot",
+      "mode": "train",
+      "executors": [
+        "Gateway"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "supply": 2.0,
+        "time": 608.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "time": 608.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "time": 608.0
+      }
+    },
+    "WARPGATETRAIN_ZEALOT": {
+      "race": "protoss",
+      "name": "Zealot",
+      "mode": "warp_in",
+      "executors": [
+        "WarpGate"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "supply": 2.0,
+        "time": 608.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": null,
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "time": 608.0
+      }
+    },
+    "RESEARCH_ADEPTRESONATINGGLAIVES": {
+      "race": "protoss",
+      "name": "AdeptPiercingAttack",
+      "mode": "research",
+      "executors": [
+        "TwilightCouncil"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 2240.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2240.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2240.0
+      }
+    },
+    "RESEARCH_BLINK": {
+      "race": "protoss",
+      "name": "BlinkTech",
+      "mode": "research",
+      "executors": [
+        "TwilightCouncil"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0,
+        "time": 2720.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 2720.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 2720.0
+      }
+    },
+    "RESEARCH_CHARGE": {
+      "race": "protoss",
+      "name": "Charge",
+      "mode": "research",
+      "executors": [
+        "TwilightCouncil"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 2240.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2240.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2240.0
+      }
+    },
+    "RESEARCH_SHADOWSTRIKE": {
+      "race": "protoss",
+      "name": "DarkTemplarBlinkUpgrade",
+      "mode": "research",
+      "executors": [
+        "DarkShrine"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 2240.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2240.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2240.0
+      }
+    },
+    "RESEARCH_EXTENDEDTHERMALLANCE": {
+      "race": "protoss",
+      "name": "ExtendedThermalLance",
+      "mode": "research",
+      "executors": [
+        "RoboticsBay"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0,
+        "time": 2240.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 2240.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 2240.0
+      }
+    },
+    "RESEARCH_GRAVITICDRIVE": {
+      "race": "protoss",
+      "name": "GraviticDrive",
+      "mode": "research",
+      "executors": [
+        "RoboticsBay"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 1280.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1280.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1280.0
+      }
+    },
+    "RESEARCH_GRAVITICBOOSTER": {
+      "race": "protoss",
+      "name": "ObserverGraviticBooster",
+      "mode": "research",
+      "executors": [
+        "RoboticsBay"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 1280.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1280.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1280.0
+      }
+    },
+    "RESEARCH_PHOENIXANIONPULSECRYSTALS": {
+      "race": "protoss",
+      "name": "PhoenixRangeUpgrade",
+      "mode": "research",
+      "executors": [
+        "FleetBeacon"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0,
+        "time": 1440.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1440.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1440.0
+      }
+    },
+    "CYBERNETICSCORERESEARCH_PROTOSSAIRARMORLEVEL1": {
+      "race": "protoss",
+      "name": "ProtossAirArmorsLevel1",
+      "mode": "research",
+      "executors": [
+        "CyberneticsCore"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 2880.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 2880.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 2880.0
+      }
+    },
+    "CYBERNETICSCORERESEARCH_PROTOSSAIRARMORLEVEL2": {
+      "race": "protoss",
+      "name": "ProtossAirArmorsLevel2",
+      "mode": "research",
+      "executors": [
+        "CyberneticsCore"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 175,
+        "gas": 175,
+        "supply": 0,
+        "time": 3440.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 225,
+        "gas": 225,
+        "time": 3440.0
+      },
+      "raw_cost": {
+        "minerals": 225,
+        "gas": 225,
+        "time": 3440.0
+      }
+    },
+    "CYBERNETICSCORERESEARCH_PROTOSSAIRARMORLEVEL3": {
+      "race": "protoss",
+      "name": "ProtossAirArmorsLevel3",
+      "mode": "research",
+      "executors": [
+        "CyberneticsCore"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 250,
+        "gas": 250,
+        "supply": 0,
+        "time": 4000.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 300,
+        "gas": 300,
+        "time": 4000.0
+      },
+      "raw_cost": {
+        "minerals": 300,
+        "gas": 300,
+        "time": 4000.0
+      }
+    },
+    "CYBERNETICSCORERESEARCH_PROTOSSAIRWEAPONSLEVEL1": {
+      "race": "protoss",
+      "name": "ProtossAirWeaponsLevel1",
+      "mode": "research",
+      "executors": [
+        "CyberneticsCore"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 2880.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2880.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2880.0
+      }
+    },
+    "CYBERNETICSCORERESEARCH_PROTOSSAIRWEAPONSLEVEL2": {
+      "race": "protoss",
+      "name": "ProtossAirWeaponsLevel2",
+      "mode": "research",
+      "executors": [
+        "CyberneticsCore"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 175,
+        "gas": 175,
+        "supply": 0,
+        "time": 3440.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 175,
+        "gas": 175,
+        "time": 3440.0
+      },
+      "raw_cost": {
+        "minerals": 175,
+        "gas": 175,
+        "time": 3440.0
+      }
+    },
+    "CYBERNETICSCORERESEARCH_PROTOSSAIRWEAPONSLEVEL3": {
+      "race": "protoss",
+      "name": "ProtossAirWeaponsLevel3",
+      "mode": "research",
+      "executors": [
+        "CyberneticsCore"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 250,
+        "gas": 250,
+        "supply": 0,
+        "time": 4000.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 250,
+        "gas": 250,
+        "time": 4000.0
+      },
+      "raw_cost": {
+        "minerals": 250,
+        "gas": 250,
+        "time": 4000.0
+      }
+    },
+    "FORGERESEARCH_PROTOSSGROUNDARMORLEVEL1": {
+      "race": "protoss",
+      "name": "ProtossGroundArmorsLevel1",
+      "mode": "research",
+      "executors": [
+        "Forge"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 2720.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2880.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2880.0
+      }
+    },
+    "FORGERESEARCH_PROTOSSGROUNDARMORLEVEL2": {
+      "race": "protoss",
+      "name": "ProtossGroundArmorsLevel2",
+      "mode": "research",
+      "executors": [
+        "Forge"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0,
+        "time": 3240.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 3440.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 3440.0
+      }
+    },
+    "FORGERESEARCH_PROTOSSGROUNDARMORLEVEL3": {
+      "race": "protoss",
+      "name": "ProtossGroundArmorsLevel3",
+      "mode": "research",
+      "executors": [
+        "Forge"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "supply": 0,
+        "time": 3760.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 4000.0
+      },
+      "raw_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 4000.0
+      }
+    },
+    "FORGERESEARCH_PROTOSSGROUNDWEAPONSLEVEL1": {
+      "race": "protoss",
+      "name": "ProtossGroundWeaponsLevel1",
+      "mode": "research",
+      "executors": [
+        "Forge"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 2720.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2880.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2880.0
+      }
+    },
+    "FORGERESEARCH_PROTOSSGROUNDWEAPONSLEVEL2": {
+      "race": "protoss",
+      "name": "ProtossGroundWeaponsLevel2",
+      "mode": "research",
+      "executors": [
+        "Forge"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0,
+        "time": 3240.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 3440.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 3440.0
+      }
+    },
+    "FORGERESEARCH_PROTOSSGROUNDWEAPONSLEVEL3": {
+      "race": "protoss",
+      "name": "ProtossGroundWeaponsLevel3",
+      "mode": "research",
+      "executors": [
+        "Forge"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "supply": 0,
+        "time": 3760.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 4000.0
+      },
+      "raw_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 4000.0
+      }
+    },
+    "FORGERESEARCH_PROTOSSSHIELDSLEVEL1": {
+      "race": "protoss",
+      "name": "ProtossShieldsLevel1",
+      "mode": "research",
+      "executors": [
+        "Forge"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0,
+        "time": 2720.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 2880.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 2880.0
+      }
+    },
+    "FORGERESEARCH_PROTOSSSHIELDSLEVEL2": {
+      "race": "protoss",
+      "name": "ProtossShieldsLevel2",
+      "mode": "research",
+      "executors": [
+        "Forge"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "supply": 0,
+        "time": 3240.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 225,
+        "gas": 225,
+        "time": 3440.0
+      },
+      "raw_cost": {
+        "minerals": 225,
+        "gas": 225,
+        "time": 3440.0
+      }
+    },
+    "FORGERESEARCH_PROTOSSSHIELDSLEVEL3": {
+      "race": "protoss",
+      "name": "ProtossShieldsLevel3",
+      "mode": "research",
+      "executors": [
+        "Forge"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 250,
+        "gas": 250,
+        "supply": 0,
+        "time": 3760.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 300,
+        "gas": 300,
+        "time": 4000.0
+      },
+      "raw_cost": {
+        "minerals": 300,
+        "gas": 300,
+        "time": 4000.0
+      }
+    },
+    "RESEARCH_PSISTORM": {
+      "race": "protoss",
+      "name": "PsiStormTech",
+      "mode": "research",
+      "executors": [
+        "TemplarArchive"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "supply": 0,
+        "time": 1760.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 1760.0
+      },
+      "raw_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 1760.0
+      }
+    },
+    "RESEARCH_WARPGATE": {
+      "race": "protoss",
+      "name": "WarpGateResearch",
+      "mode": "research",
+      "executors": [
+        "CyberneticsCore"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 50,
+        "gas": 50,
+        "supply": 0,
+        "time": 2240.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 50,
+        "gas": 50,
+        "time": 2240.0
+      },
+      "raw_cost": {
+        "minerals": 50,
+        "gas": 50,
+        "time": 2240.0
+      }
+    },
+    "MORPHTOBANELING_BANELING": {
+      "race": "zerg",
+      "name": "Baneling",
+      "mode": "morph",
+      "executors": [
+        "Zergling"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 25,
+        "gas": 25,
+        "supply": 0,
+        "time": 320.0,
+        "consumed_entity": "Zergling"
+      },
+      "engine_ability_cost": {
+        "minerals": 25,
+        "gas": 25,
+        "time": 320.0
+      },
+      "raw_cost": {
+        "minerals": 50,
+        "gas": 25,
+        "time": 320.0
+      }
+    },
+    "ZERGBUILD_BANELINGNEST": {
+      "race": "zerg",
+      "name": "BanelingNest",
+      "mode": "worker_build",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 50,
+        "supply": -1,
+        "time": 960.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 50,
+        "time": 960.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 50,
+        "time": 960.0
+      }
+    },
+    "MORPHTOBROODLORD_BROODLORD": {
+      "race": "zerg",
+      "name": "BroodLord",
+      "mode": "morph",
+      "executors": [
+        "Corruptor"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 2,
+        "time": 541.34765625,
+        "consumed_entity": "Corruptor"
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 541.34765625
+      },
+      "raw_cost": {
+        "minerals": 300,
+        "gas": 250,
+        "time": 541.34765625
+      }
+    },
+    "LARVATRAIN_CORRUPTOR": {
+      "race": "zerg",
+      "name": "Corruptor",
+      "mode": "morph",
+      "executors": [
+        "Larva"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "supply": 2,
+        "time": 640.0,
+        "consumed_entity": "Larva"
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "time": 640.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "time": 640.0
+      }
+    },
+    "LARVATRAIN_DRONE": {
+      "race": "zerg",
+      "name": "Drone",
+      "mode": "morph",
+      "executors": [
+        "Larva"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 50,
+        "gas": 0,
+        "supply": 1,
+        "time": 272.0,
+        "consumed_entity": "Larva"
+      },
+      "engine_ability_cost": {
+        "minerals": 50,
+        "gas": 0,
+        "time": 272.0
+      },
+      "raw_cost": {
+        "minerals": 50,
+        "gas": 0,
+        "time": 272.0
+      }
+    },
+    "ZERGBUILD_EVOLUTIONCHAMBER": {
+      "race": "zerg",
+      "name": "EvolutionChamber",
+      "mode": "worker_build",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 75,
+        "gas": 0,
+        "supply": -1,
+        "time": 560.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 75,
+        "gas": 0,
+        "time": 560.0
+      },
+      "raw_cost": {
+        "minerals": 125,
+        "gas": 0,
+        "time": 560.0
+      }
+    },
+    "ZERGBUILD_EXTRACTOR": {
+      "race": "zerg",
+      "name": "Extractor",
+      "mode": "gas",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 25,
+        "gas": 0,
+        "supply": -1,
+        "time": 480.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 25,
+        "gas": 0,
+        "time": 480.0
+      },
+      "raw_cost": {
+        "minerals": 75,
+        "gas": 0,
+        "time": 480.0
+      }
+    },
+    "UPGRADETOGREATERSPIRE_GREATERSPIRE": {
+      "race": "zerg",
+      "name": "GreaterSpire",
+      "mode": "morph",
+      "executors": [
+        "Spire"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 150,
+        "supply": 0,
+        "time": 1600.0,
+        "consumed_entity": "Spire"
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 150,
+        "time": 1600.0
+      },
+      "raw_cost": {
+        "minerals": 350,
+        "gas": 350,
+        "time": 1600.0
+      }
+    },
+    "ZERGBUILD_HATCHERY": {
+      "race": "zerg",
+      "name": "Hatchery",
+      "mode": "expand",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 275,
+        "gas": 0,
+        "supply": -7,
+        "time": 1600.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 300,
+        "gas": 0,
+        "time": 1600.0
+      },
+      "raw_cost": {
+        "minerals": 350,
+        "gas": 0,
+        "time": 1600.0
+      }
+    },
+    "UPGRADETOHIVE_HIVE": {
+      "race": "zerg",
+      "name": "Hive",
+      "mode": "morph",
+      "executors": [
+        "Lair"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 200,
+        "gas": 150,
+        "supply": 0,
+        "time": 1600.0,
+        "consumed_entity": "Lair"
+      },
+      "engine_ability_cost": {
+        "minerals": 200,
+        "gas": 150,
+        "time": 1600.0
+      },
+      "raw_cost": {
+        "minerals": 700,
+        "gas": 250,
+        "time": 1600.0
+      }
+    },
+    "LARVATRAIN_HYDRALISK": {
+      "race": "zerg",
+      "name": "Hydralisk",
+      "mode": "morph",
+      "executors": [
+        "Larva"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 50,
+        "supply": 2,
+        "time": 528.0,
+        "consumed_entity": "Larva"
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 50,
+        "time": 528.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 50,
+        "time": 528.0
+      }
+    },
+    "ZERGBUILD_HYDRALISKDEN": {
+      "race": "zerg",
+      "name": "HydraliskDen",
+      "mode": "worker_build",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": -1,
+        "time": 640.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 640.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "time": 640.0
+      }
+    },
+    "ZERGBUILD_INFESTATIONPIT": {
+      "race": "zerg",
+      "name": "InfestationPit",
+      "mode": "worker_build",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": -1,
+        "time": 800.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 800.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "time": 800.0
+      }
+    },
+    "LARVATRAIN_INFESTOR": {
+      "race": "zerg",
+      "name": "Infestor",
+      "mode": "morph",
+      "executors": [
+        "Larva"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 150,
+        "supply": 2,
+        "time": 800.0,
+        "consumed_entity": "Larva"
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 150,
+        "time": 800.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 150,
+        "time": 800.0
+      }
+    },
+    "UPGRADETOLAIR_LAIR": {
+      "race": "zerg",
+      "name": "Lair",
+      "mode": "morph",
+      "executors": [
+        "Hatchery"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "supply": 0,
+        "time": 1280.0,
+        "consumed_entity": "Hatchery"
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 100,
+        "time": 1280.0
+      },
+      "raw_cost": {
+        "minerals": 500,
+        "gas": 100,
+        "time": 1280.0
+      }
+    },
+    "BUILD_LURKERDEN": {
+      "race": "zerg",
+      "name": "LurkerDenMP",
+      "mode": "worker_build",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 150,
+        "supply": -1,
+        "time": 1280.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 150,
+        "time": 1920.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1920.0
+      }
+    },
+    "MORPH_LURKER": {
+      "race": "zerg",
+      "name": "LurkerMP",
+      "mode": "morph",
+      "executors": [
+        "Hydralisk"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 50,
+        "gas": 100,
+        "supply": 1,
+        "time": 553.328125,
+        "consumed_entity": "Hydralisk"
+      },
+      "engine_ability_cost": {
+        "minerals": 50,
+        "gas": 100,
+        "time": 553.328125
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 553.328125
+      }
+    },
+    "LARVATRAIN_MUTALISK": {
+      "race": "zerg",
+      "name": "Mutalisk",
+      "mode": "morph",
+      "executors": [
+        "Larva"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 2,
+        "time": 528.0,
+        "consumed_entity": "Larva"
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 528.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 528.0
+      }
+    },
+    "ZERGBUILD_NYDUSNETWORK": {
+      "race": "zerg",
+      "name": "NydusNetwork",
+      "mode": "worker_build",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": -1,
+        "time": 800.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 800.0
+      },
+      "raw_cost": {
+        "minerals": 200,
+        "gas": 150,
+        "time": 800.0
+      }
+    },
+    "LARVATRAIN_OVERLORD": {
+      "race": "zerg",
+      "name": "Overlord",
+      "mode": "morph",
+      "executors": [
+        "Larva"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "supply": -8,
+        "time": 400.0,
+        "consumed_entity": "Larva"
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "time": 400.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "time": 400.0
+      }
+    },
+    "MORPH_OVERLORDTRANSPORT": {
+      "race": "zerg",
+      "name": "OverlordTransport",
+      "mode": "morph",
+      "executors": [
+        "Overlord"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 0,
+        "gas": 0,
+        "supply": 0,
+        "time": 336.015625,
+        "consumed_entity": "Overlord"
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "time": 266.6796875
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "time": 266.6796875
+      }
+    },
+    "MORPH_OVERSEER": {
+      "race": "zerg",
+      "name": "Overseer",
+      "mode": "morph",
+      "executors": [
+        "Overlord",
+        "OverlordTransport"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 50,
+        "gas": 50,
+        "supply": 0,
+        "time": 266.6796875,
+        "consumed_entity": "OverlordTransport"
+      },
+      "engine_ability_cost": {
+        "minerals": 50,
+        "gas": 50,
+        "time": 266.6796875
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 50,
+        "time": 266.6796875
+      }
+    },
+    "TRAINQUEEN_QUEEN": {
+      "race": "zerg",
+      "name": "Queen",
+      "mode": "train",
+      "executors": [
+        "Hatchery",
+        "Hive",
+        "Lair"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 175,
+        "gas": 0,
+        "supply": 2.0,
+        "time": 800.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "time": 800.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "time": 800.0
+      }
+    },
+    "MORPHTORAVAGER_RAVAGER": {
+      "race": "zerg",
+      "name": "Ravager",
+      "mode": "morph",
+      "executors": [
+        "Roach"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 25,
+        "gas": 75,
+        "supply": 1,
+        "time": 272.0,
+        "consumed_entity": "Roach"
+      },
+      "engine_ability_cost": {
+        "minerals": 25,
+        "gas": 75,
+        "time": 196.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 196.0
+      }
+    },
+    "LARVATRAIN_ROACH": {
+      "race": "zerg",
+      "name": "Roach",
+      "mode": "morph",
+      "executors": [
+        "Larva"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 75,
+        "gas": 25,
+        "supply": 2,
+        "time": 432.0,
+        "consumed_entity": "Larva"
+      },
+      "engine_ability_cost": {
+        "minerals": 75,
+        "gas": 25,
+        "time": 432.0
+      },
+      "raw_cost": {
+        "minerals": 75,
+        "gas": 25,
+        "time": 432.0
+      }
+    },
+    "ZERGBUILD_ROACHWARREN": {
+      "race": "zerg",
+      "name": "RoachWarren",
+      "mode": "worker_build",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "supply": -1,
+        "time": 880.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "time": 880.0
+      },
+      "raw_cost": {
+        "minerals": 200,
+        "gas": 0,
+        "time": 880.0
+      }
+    },
+    "ZERGBUILD_SPAWNINGPOOL": {
+      "race": "zerg",
+      "name": "SpawningPool",
+      "mode": "worker_build",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 200,
+        "gas": 0,
+        "supply": -1,
+        "time": 1040.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 200,
+        "gas": 0,
+        "time": 1040.0
+      },
+      "raw_cost": {
+        "minerals": 250,
+        "gas": 0,
+        "time": 1040.0
+      }
+    },
+    "ZERGBUILD_SPINECRAWLER": {
+      "race": "zerg",
+      "name": "SpineCrawler",
+      "mode": "worker_build",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "supply": -1,
+        "time": 800.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 0,
+        "time": 800.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 0,
+        "time": 800.0
+      }
+    },
+    "ZERGBUILD_SPIRE": {
+      "race": "zerg",
+      "name": "Spire",
+      "mode": "worker_build",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "supply": -1,
+        "time": 1600.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 1600.0
+      },
+      "raw_cost": {
+        "minerals": 250,
+        "gas": 200,
+        "time": 1600.0
+      }
+    },
+    "ZERGBUILD_SPORECRAWLER": {
+      "race": "zerg",
+      "name": "SporeCrawler",
+      "mode": "worker_build",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 75,
+        "gas": 0,
+        "supply": -1,
+        "time": 480.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 75,
+        "gas": 0,
+        "time": 480.0
+      },
+      "raw_cost": {
+        "minerals": 125,
+        "gas": 0,
+        "time": 480.0
+      }
+    },
+    "TRAIN_SWARMHOST": {
+      "race": "zerg",
+      "name": "SwarmHostMP",
+      "mode": "train",
+      "executors": [
+        "Larva"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 75,
+        "supply": 3.0,
+        "time": 640.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 75,
+        "time": 640.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 75,
+        "time": 640.0
+      }
+    },
+    "LARVATRAIN_ULTRALISK": {
+      "race": "zerg",
+      "name": "Ultralisk",
+      "mode": "morph",
+      "executors": [
+        "Larva"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 275,
+        "gas": 200,
+        "supply": 6,
+        "time": 880.0,
+        "consumed_entity": "Larva"
+      },
+      "engine_ability_cost": {
+        "minerals": 300,
+        "gas": 200,
+        "time": 880.0
+      },
+      "raw_cost": {
+        "minerals": 300,
+        "gas": 200,
+        "time": 880.0
+      }
+    },
+    "ZERGBUILD_ULTRALISKCAVERN": {
+      "race": "zerg",
+      "name": "UltraliskCavern",
+      "mode": "worker_build",
+      "executors": [
+        "Drone"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 200,
+        "supply": -1,
+        "time": 1040.0,
+        "consumed_entity": "Drone"
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 200,
+        "time": 1040.0
+      },
+      "raw_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 1040.0
+      }
+    },
+    "LARVATRAIN_VIPER": {
+      "race": "zerg",
+      "name": "Viper",
+      "mode": "morph",
+      "executors": [
+        "Larva"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 200,
+        "supply": 3,
+        "time": 640.0,
+        "consumed_entity": "Larva"
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 200,
+        "time": 640.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 200,
+        "time": 640.0
+      }
+    },
+    "LARVATRAIN_ZERGLING": {
+      "race": "zerg",
+      "name": "Zergling",
+      "mode": "morph",
+      "executors": [
+        "Larva"
+      ],
+      "count": 2,
+      "db_cost": {
+        "minerals": 50,
+        "gas": 0,
+        "supply": 1,
+        "time": 384.0,
+        "consumed_entity": "Larva"
+      },
+      "engine_ability_cost": {
+        "minerals": 50,
+        "gas": 0,
+        "time": 384.0
+      },
+      "raw_cost": {
+        "minerals": 25,
+        "gas": 0,
+        "time": 384.0
+      }
+    },
+    "RESEARCH_ANABOLICSYNTHESIS": {
+      "race": "zerg",
+      "name": "AnabolicSynthesis",
+      "mode": "research",
+      "executors": [
+        "UltraliskCavern"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0,
+        "time": 960.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 960.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 960.0
+      }
+    },
+    "RESEARCH_BURROW": {
+      "race": "zerg",
+      "name": "Burrow",
+      "mode": "research",
+      "executors": [
+        "Hatchery",
+        "Hive",
+        "Lair"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 1600.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1600.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1600.0
+      }
+    },
+    "RESEARCH_CENTRIFUGALHOOKS": {
+      "race": "zerg",
+      "name": "CentrificalHooks",
+      "mode": "research",
+      "executors": [
+        "BanelingNest"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 1600.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1760.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1760.0
+      }
+    },
+    "RESEARCH_CHITINOUSPLATING": {
+      "race": "zerg",
+      "name": "ChitinousPlating",
+      "mode": "research",
+      "executors": [
+        "UltraliskCavern"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0,
+        "time": 1760.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1760.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1760.0
+      }
+    },
+    "RESEARCH_ADAPTIVETALONS": {
+      "race": "zerg",
+      "name": "DiggingClaws",
+      "mode": "research",
+      "executors": [
+        "LurkerDenMP"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 1280.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1200.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1200.0
+      }
+    },
+    "RESEARCH_GROOVEDSPINES": {
+      "race": "zerg",
+      "name": "EvolveGroovedSpines",
+      "mode": "research",
+      "executors": [
+        "HydraliskDen"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 75,
+        "gas": 75,
+        "supply": 0,
+        "time": 1120.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1600.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1600.0
+      }
+    },
+    "RESEARCH_MUSCULARAUGMENTS": {
+      "race": "zerg",
+      "name": "EvolveMuscularAugments",
+      "mode": "research",
+      "executors": [
+        "HydraliskDen"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 1440.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1600.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1600.0
+      }
+    },
+    "RESEARCH_GLIALREGENERATION": {
+      "race": "zerg",
+      "name": "GlialReconstitution",
+      "mode": "research",
+      "executors": [
+        "RoachWarren"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 1760.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1760.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1760.0
+      }
+    },
+    "RESEARCH_NEURALPARASITE": {
+      "race": "zerg",
+      "name": "NeuralParasite",
+      "mode": "research",
+      "executors": [
+        "InfestationPit"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0,
+        "time": 1760.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1760.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 1760.0
+      }
+    },
+    "RESEARCH_TUNNELINGCLAWS": {
+      "race": "zerg",
+      "name": "TunnelingClaws",
+      "mode": "research",
+      "executors": [
+        "RoachWarren"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 1760.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1760.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1760.0
+      }
+    },
+    "RESEARCH_ZERGFLYERARMORLEVEL1": {
+      "race": "zerg",
+      "name": "ZergFlyerArmorsLevel1",
+      "mode": "research",
+      "executors": [
+        "GreaterSpire",
+        "Spire"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 2560.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 2560.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 2560.0
+      }
+    },
+    "RESEARCH_ZERGFLYERARMORLEVEL2": {
+      "race": "zerg",
+      "name": "ZergFlyerArmorsLevel2",
+      "mode": "research",
+      "executors": [
+        "GreaterSpire",
+        "Spire"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 175,
+        "gas": 175,
+        "supply": 0,
+        "time": 3040.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 225,
+        "gas": 225,
+        "time": 3040.0
+      },
+      "raw_cost": {
+        "minerals": 225,
+        "gas": 225,
+        "time": 3040.0
+      }
+    },
+    "RESEARCH_ZERGFLYERARMORLEVEL3": {
+      "race": "zerg",
+      "name": "ZergFlyerArmorsLevel3",
+      "mode": "research",
+      "executors": [
+        "GreaterSpire",
+        "Spire"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 250,
+        "gas": 250,
+        "supply": 0,
+        "time": 3520.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 300,
+        "gas": 300,
+        "time": 3520.0
+      },
+      "raw_cost": {
+        "minerals": 300,
+        "gas": 300,
+        "time": 3520.0
+      }
+    },
+    "RESEARCH_ZERGFLYERATTACKLEVEL1": {
+      "race": "zerg",
+      "name": "ZergFlyerWeaponsLevel1",
+      "mode": "research",
+      "executors": [
+        "GreaterSpire",
+        "Spire"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 2560.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2560.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2560.0
+      }
+    },
+    "RESEARCH_ZERGFLYERATTACKLEVEL2": {
+      "race": "zerg",
+      "name": "ZergFlyerWeaponsLevel2",
+      "mode": "research",
+      "executors": [
+        "GreaterSpire",
+        "Spire"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 175,
+        "gas": 175,
+        "supply": 0,
+        "time": 3040.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 175,
+        "gas": 175,
+        "time": 3040.0
+      },
+      "raw_cost": {
+        "minerals": 175,
+        "gas": 175,
+        "time": 3040.0
+      }
+    },
+    "RESEARCH_ZERGFLYERATTACKLEVEL3": {
+      "race": "zerg",
+      "name": "ZergFlyerWeaponsLevel3",
+      "mode": "research",
+      "executors": [
+        "GreaterSpire",
+        "Spire"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 250,
+        "gas": 250,
+        "supply": 0,
+        "time": 3520.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 250,
+        "gas": 250,
+        "time": 3520.0
+      },
+      "raw_cost": {
+        "minerals": 250,
+        "gas": 250,
+        "time": 3520.0
+      }
+    },
+    "RESEARCH_ZERGGROUNDARMORLEVEL1": {
+      "race": "zerg",
+      "name": "ZergGroundArmorsLevel1",
+      "mode": "research",
+      "executors": [
+        "EvolutionChamber"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0,
+        "time": 2560.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 2560.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 2560.0
+      }
+    },
+    "RESEARCH_ZERGGROUNDARMORLEVEL2": {
+      "race": "zerg",
+      "name": "ZergGroundArmorsLevel2",
+      "mode": "research",
+      "executors": [
+        "EvolutionChamber"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "supply": 0,
+        "time": 3040.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 225,
+        "gas": 225,
+        "time": 3040.0
+      },
+      "raw_cost": {
+        "minerals": 225,
+        "gas": 225,
+        "time": 3040.0
+      }
+    },
+    "RESEARCH_ZERGGROUNDARMORLEVEL3": {
+      "race": "zerg",
+      "name": "ZergGroundArmorsLevel3",
+      "mode": "research",
+      "executors": [
+        "EvolutionChamber"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 250,
+        "gas": 250,
+        "supply": 0,
+        "time": 3520.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 300,
+        "gas": 300,
+        "time": 3520.0
+      },
+      "raw_cost": {
+        "minerals": 300,
+        "gas": 300,
+        "time": 3520.0
+      }
+    },
+    "RESEARCH_ZERGMELEEWEAPONSLEVEL1": {
+      "race": "zerg",
+      "name": "ZergMeleeWeaponsLevel1",
+      "mode": "research",
+      "executors": [
+        "EvolutionChamber"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 2560.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2560.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2560.0
+      }
+    },
+    "RESEARCH_ZERGMELEEWEAPONSLEVEL2": {
+      "race": "zerg",
+      "name": "ZergMeleeWeaponsLevel2",
+      "mode": "research",
+      "executors": [
+        "EvolutionChamber"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0,
+        "time": 3040.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 3040.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 3040.0
+      }
+    },
+    "RESEARCH_ZERGMELEEWEAPONSLEVEL3": {
+      "race": "zerg",
+      "name": "ZergMeleeWeaponsLevel3",
+      "mode": "research",
+      "executors": [
+        "EvolutionChamber"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "supply": 0,
+        "time": 3520.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 3520.0
+      },
+      "raw_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 3520.0
+      }
+    },
+    "RESEARCH_ZERGMISSILEWEAPONSLEVEL1": {
+      "race": "zerg",
+      "name": "ZergMissileWeaponsLevel1",
+      "mode": "research",
+      "executors": [
+        "EvolutionChamber"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 2560.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2560.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 2560.0
+      }
+    },
+    "RESEARCH_ZERGMISSILEWEAPONSLEVEL2": {
+      "race": "zerg",
+      "name": "ZergMissileWeaponsLevel2",
+      "mode": "research",
+      "executors": [
+        "EvolutionChamber"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "supply": 0,
+        "time": 3040.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 3040.0
+      },
+      "raw_cost": {
+        "minerals": 150,
+        "gas": 150,
+        "time": 3040.0
+      }
+    },
+    "RESEARCH_ZERGMISSILEWEAPONSLEVEL3": {
+      "race": "zerg",
+      "name": "ZergMissileWeaponsLevel3",
+      "mode": "research",
+      "executors": [
+        "EvolutionChamber"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "supply": 0,
+        "time": 3520.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 3520.0
+      },
+      "raw_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 3520.0
+      }
+    },
+    "RESEARCH_PNEUMATIZEDCARAPACE": {
+      "race": "zerg",
+      "name": "overlordspeed",
+      "mode": "research",
+      "executors": [
+        "Hatchery",
+        "Hive",
+        "Lair"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 960.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 960.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 960.0
+      }
+    },
+    "RESEARCH_ZERGLINGADRENALGLANDS": {
+      "race": "zerg",
+      "name": "zerglingattackspeed",
+      "mode": "research",
+      "executors": [
+        "SpawningPool"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "supply": 0,
+        "time": 2080.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 2080.0
+      },
+      "raw_cost": {
+        "minerals": 200,
+        "gas": 200,
+        "time": 2080.0
+      }
+    },
+    "RESEARCH_ZERGLINGMETABOLICBOOST": {
+      "race": "zerg",
+      "name": "zerglingmovementspeed",
+      "mode": "research",
+      "executors": [
+        "SpawningPool"
+      ],
+      "count": 1,
+      "db_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "supply": 0,
+        "time": 1760.0,
+        "consumed_entity": ""
+      },
+      "engine_ability_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1760.0
+      },
+      "raw_cost": {
+        "minerals": 100,
+        "gas": 100,
+        "time": 1760.0
+      }
+    }
+  },
+  "units": {
+    "Adept": {
+      "minerals": 100,
+      "gas": 25,
+      "time": 672.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "TRAIN_ADEPT"
+    },
+    "Archon": {
+      "minerals": 175,
+      "gas": 275,
+      "time": 0.0,
+      "food_required": 4.0,
+      "food_provided": 0.0,
+      "creation_ability": null
+    },
+    "Assimilator": {
+      "minerals": 75,
+      "gas": 0,
+      "time": 480.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_ASSIMILATOR"
+    },
+    "Carrier": {
+      "minerals": 350,
+      "gas": 250,
+      "time": 1440.0,
+      "food_required": 6.0,
+      "food_provided": 0.0,
+      "creation_ability": "STARGATETRAIN_CARRIER"
+    },
+    "Colossus": {
+      "minerals": 300,
+      "gas": 200,
+      "time": 1200.0,
+      "food_required": 6.0,
+      "food_provided": 0.0,
+      "creation_ability": "ROBOTICSFACILITYTRAIN_COLOSSUS"
+    },
+    "CyberneticsCore": {
+      "minerals": 150,
+      "gas": 0,
+      "time": 800.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_CYBERNETICSCORE"
+    },
+    "DarkShrine": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 1600.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_DARKSHRINE"
+    },
+    "DarkTemplar": {
+      "minerals": 125,
+      "gas": 125,
+      "time": 880.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "GATEWAYTRAIN_DARKTEMPLAR"
+    },
+    "Disruptor": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 800.0,
+      "food_required": 3.0,
+      "food_provided": 0.0,
+      "creation_ability": "TRAIN_DISRUPTOR"
+    },
+    "FleetBeacon": {
+      "minerals": 300,
+      "gas": 200,
+      "time": 960.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_FLEETBEACON"
+    },
+    "Forge": {
+      "minerals": 150,
+      "gas": 0,
+      "time": 720.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_FORGE"
+    },
+    "Gateway": {
+      "minerals": 150,
+      "gas": 0,
+      "time": 1040.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_GATEWAY"
+    },
+    "HighTemplar": {
+      "minerals": 50,
+      "gas": 150,
+      "time": 880.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "GATEWAYTRAIN_HIGHTEMPLAR"
+    },
+    "Immortal": {
+      "minerals": 275,
+      "gas": 100,
+      "time": 880.0,
+      "food_required": 4.0,
+      "food_provided": 0.0,
+      "creation_ability": "ROBOTICSFACILITYTRAIN_IMMORTAL"
+    },
+    "Mothership": {
+      "minerals": 400,
+      "gas": 400,
+      "time": 2560.0,
+      "food_required": 8.0,
+      "food_provided": 0.0,
+      "creation_ability": "NEXUSTRAINMOTHERSHIP_MOTHERSHIP"
+    },
+    "Nexus": {
+      "minerals": 400,
+      "gas": 0,
+      "time": 1600.0,
+      "food_required": 0.0,
+      "food_provided": 15.0,
+      "creation_ability": "PROTOSSBUILD_NEXUS"
+    },
+    "Observer": {
+      "minerals": 25,
+      "gas": 75,
+      "time": 480.0,
+      "food_required": 1.0,
+      "food_provided": 0.0,
+      "creation_ability": "ROBOTICSFACILITYTRAIN_OBSERVER"
+    },
+    "Oracle": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 832.0,
+      "food_required": 3.0,
+      "food_provided": 0.0,
+      "creation_ability": "STARGATETRAIN_ORACLE"
+    },
+    "Phoenix": {
+      "minerals": 150,
+      "gas": 100,
+      "time": 560.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "STARGATETRAIN_PHOENIX"
+    },
+    "PhotonCannon": {
+      "minerals": 150,
+      "gas": 0,
+      "time": 640.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_PHOTONCANNON"
+    },
+    "Probe": {
+      "minerals": 50,
+      "gas": 0,
+      "time": 272.0,
+      "food_required": 1.0,
+      "food_provided": 0.0,
+      "creation_ability": "NEXUSTRAIN_PROBE"
+    },
+    "Pylon": {
+      "minerals": 100,
+      "gas": 0,
+      "time": 400.0,
+      "food_required": 0.0,
+      "food_provided": 8.0,
+      "creation_ability": "PROTOSSBUILD_PYLON"
+    },
+    "RoboticsBay": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 1040.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_ROBOTICSBAY"
+    },
+    "RoboticsFacility": {
+      "minerals": 150,
+      "gas": 100,
+      "time": 1040.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_ROBOTICSFACILITY"
+    },
+    "Sentry": {
+      "minerals": 50,
+      "gas": 100,
+      "time": 592.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "GATEWAYTRAIN_SENTRY"
+    },
+    "ShieldBattery": {
+      "minerals": 100,
+      "gas": 0,
+      "time": 640.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "BUILD_SHIELDBATTERY"
+    },
+    "Stalker": {
+      "minerals": 125,
+      "gas": 50,
+      "time": 672.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "GATEWAYTRAIN_STALKER"
+    },
+    "Stargate": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 960.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_STARGATE"
+    },
+    "Tempest": {
+      "minerals": 250,
+      "gas": 175,
+      "time": 960.0,
+      "food_required": 5.0,
+      "food_provided": 0.0,
+      "creation_ability": "STARGATETRAIN_TEMPEST"
+    },
+    "TemplarArchive": {
+      "minerals": 150,
+      "gas": 200,
+      "time": 800.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_TEMPLARARCHIVE"
+    },
+    "TwilightCouncil": {
+      "minerals": 150,
+      "gas": 100,
+      "time": 800.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "PROTOSSBUILD_TWILIGHTCOUNCIL"
+    },
+    "VoidRay": {
+      "minerals": 250,
+      "gas": 150,
+      "time": 960.0,
+      "food_required": 4.0,
+      "food_provided": 0.0,
+      "creation_ability": "STARGATETRAIN_VOIDRAY"
+    },
+    "WarpPrism": {
+      "minerals": 200,
+      "gas": 0,
+      "time": 800.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "ROBOTICSFACILITYTRAIN_WARPPRISM"
+    },
+    "Zealot": {
+      "minerals": 100,
+      "gas": 0,
+      "time": 608.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "GATEWAYTRAIN_ZEALOT"
+    },
+    "Baneling": {
+      "minerals": 50,
+      "gas": 25,
+      "time": 320.0,
+      "food_required": 0.5,
+      "food_provided": 0.0,
+      "creation_ability": "MORPHZERGLINGTOBANELING_BANELING"
+    },
+    "BanelingNest": {
+      "minerals": 150,
+      "gas": 50,
+      "time": 960.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_BANELINGNEST"
+    },
+    "BroodLord": {
+      "minerals": 300,
+      "gas": 250,
+      "time": 541.34765625,
+      "food_required": 4.0,
+      "food_provided": 0.0,
+      "creation_ability": "MORPHTOBROODLORD_BROODLORD"
+    },
+    "Corruptor": {
+      "minerals": 150,
+      "gas": 100,
+      "time": 640.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_CORRUPTOR"
+    },
+    "Drone": {
+      "minerals": 50,
+      "gas": 0,
+      "time": 272.0,
+      "food_required": 1.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_DRONE"
+    },
+    "EvolutionChamber": {
+      "minerals": 125,
+      "gas": 0,
+      "time": 560.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_EVOLUTIONCHAMBER"
+    },
+    "Extractor": {
+      "minerals": 75,
+      "gas": 0,
+      "time": 480.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_EXTRACTOR"
+    },
+    "GreaterSpire": {
+      "minerals": 350,
+      "gas": 350,
+      "time": 1600.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "UPGRADETOGREATERSPIRE_GREATERSPIRE"
+    },
+    "Hatchery": {
+      "minerals": 350,
+      "gas": 0,
+      "time": 1600.0,
+      "food_required": 0.0,
+      "food_provided": 6.0,
+      "creation_ability": "ZERGBUILD_HATCHERY"
+    },
+    "Hive": {
+      "minerals": 700,
+      "gas": 250,
+      "time": 1600.0,
+      "food_required": 0.0,
+      "food_provided": 6.0,
+      "creation_ability": "UPGRADETOHIVE_HIVE"
+    },
+    "Hydralisk": {
+      "minerals": 100,
+      "gas": 50,
+      "time": 528.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_HYDRALISK"
+    },
+    "HydraliskDen": {
+      "minerals": 150,
+      "gas": 100,
+      "time": 640.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_HYDRALISKDEN"
+    },
+    "InfestationPit": {
+      "minerals": 150,
+      "gas": 100,
+      "time": 800.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_INFESTATIONPIT"
+    },
+    "Infestor": {
+      "minerals": 100,
+      "gas": 150,
+      "time": 800.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_INFESTOR"
+    },
+    "Lair": {
+      "minerals": 500,
+      "gas": 100,
+      "time": 1280.0,
+      "food_required": 0.0,
+      "food_provided": 6.0,
+      "creation_ability": "UPGRADETOLAIR_LAIR"
+    },
+    "LurkerDenMP": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 1920.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "BUILD_LURKERDEN"
+    },
+    "LurkerMP": {
+      "minerals": 150,
+      "gas": 150,
+      "time": 553.328125,
+      "food_required": 3.0,
+      "food_provided": 0.0,
+      "creation_ability": "MORPH_LURKER"
+    },
+    "Mutalisk": {
+      "minerals": 100,
+      "gas": 100,
+      "time": 528.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_MUTALISK"
+    },
+    "NydusNetwork": {
+      "minerals": 200,
+      "gas": 150,
+      "time": 800.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_NYDUSNETWORK"
+    },
+    "Overlord": {
+      "minerals": 100,
+      "gas": 0,
+      "time": 400.0,
+      "food_required": 0.0,
+      "food_provided": 8.0,
+      "creation_ability": "LARVATRAIN_OVERLORD"
+    },
+    "OverlordTransport": {
+      "minerals": 100,
+      "gas": 0,
+      "time": 266.6796875,
+      "food_required": 0.0,
+      "food_provided": 8.0,
+      "creation_ability": "MORPH_OVERLORDTRANSPORT"
+    },
+    "Overseer": {
+      "minerals": 150,
+      "gas": 50,
+      "time": 266.6796875,
+      "food_required": 0.0,
+      "food_provided": 8.0,
+      "creation_ability": "MORPH_OVERSEER"
+    },
+    "Queen": {
+      "minerals": 150,
+      "gas": 0,
+      "time": 800.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "TRAINQUEEN_QUEEN"
+    },
+    "Ravager": {
+      "minerals": 100,
+      "gas": 100,
+      "time": 196.0,
+      "food_required": 3.0,
+      "food_provided": 0.0,
+      "creation_ability": "MORPHTORAVAGER_RAVAGER"
+    },
+    "Roach": {
+      "minerals": 75,
+      "gas": 25,
+      "time": 432.0,
+      "food_required": 2.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_ROACH"
+    },
+    "RoachWarren": {
+      "minerals": 200,
+      "gas": 0,
+      "time": 880.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_ROACHWARREN"
+    },
+    "SpawningPool": {
+      "minerals": 250,
+      "gas": 0,
+      "time": 1040.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_SPAWNINGPOOL"
+    },
+    "SpineCrawler": {
+      "minerals": 150,
+      "gas": 0,
+      "time": 800.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_SPINECRAWLER"
+    },
+    "Spire": {
+      "minerals": 250,
+      "gas": 200,
+      "time": 1600.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_SPIRE"
+    },
+    "SporeCrawler": {
+      "minerals": 125,
+      "gas": 0,
+      "time": 480.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_SPORECRAWLER"
+    },
+    "SwarmHostMP": {
+      "minerals": 100,
+      "gas": 75,
+      "time": 640.0,
+      "food_required": 3.0,
+      "food_provided": 0.0,
+      "creation_ability": "TRAIN_SWARMHOST"
+    },
+    "Ultralisk": {
+      "minerals": 300,
+      "gas": 200,
+      "time": 880.0,
+      "food_required": 6.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_ULTRALISK"
+    },
+    "UltraliskCavern": {
+      "minerals": 200,
+      "gas": 200,
+      "time": 1040.0,
+      "food_required": 0.0,
+      "food_provided": 0.0,
+      "creation_ability": "ZERGBUILD_ULTRALISKCAVERN"
+    },
+    "Viper": {
+      "minerals": 100,
+      "gas": 200,
+      "time": 640.0,
+      "food_required": 3.0,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_VIPER"
+    },
+    "Zergling": {
+      "minerals": 25,
+      "gas": 0,
+      "time": 384.0,
+      "food_required": 0.5,
+      "food_provided": 0.0,
+      "creation_ability": "LARVATRAIN_ZERGLING"
+    }
+  }
+}
