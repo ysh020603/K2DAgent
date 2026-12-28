@@ -10,7 +10,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from k2d_support import digest, mode, MANIFEST, PHASES, RACES, atomic
+from k2d_support import DEFAULT_GAME_TIME_LIMIT, digest, mode, MANIFEST, PHASES, RACES, atomic
 from k2d_transport import payload_bytes
 from sc2_runtime import ensure_bundled_python_sc2
 ensure_bundled_python_sc2()
@@ -187,7 +187,7 @@ def main():
         print(row['match'],row['executor'],row['result'],row['calls'],row['orders'],row['issued'],row['done'],row['engine_rejections'])
     if a.matrix:
         assert len(results)==9 and {r['match'] for r in results}=={a+'-'+b for a in RACES for b in RACES}
-        assert all(r['difficulty']=='Medium' and r['limit']==1500 for r in results)
+        assert all(r['difficulty']=='Medium' and r['limit']==DEFAULT_GAME_TIME_LIMIT for r in results)
         assert len({r['seed'] for r in results})==9 and {r['map'] for r in results}=={'AutomatonLE','KairosJunctionLE'}
     nums=('cycles','accepted','calls','invalid_call_attempts','degraded','recovered','http_retries','orders','issued','done','wire','input_tokens','output_tokens')
     total={k:sum(x[k] for x in results) for k in nums}

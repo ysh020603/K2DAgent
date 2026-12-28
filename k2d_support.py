@@ -11,6 +11,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 RACES = ('protoss', 'terran', 'zerg')
+DEFAULT_GAME_TIME_LIMIT = 1200
 MANIFEST = json.loads((ROOT / 'provenance/manifest.json').read_text())
 PHASES = ('plan_development','plan_enemy','final_order')
 

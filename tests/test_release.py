@@ -1,6 +1,7 @@
 """Public release regression checks. No live endpoints or game client required."""
 import asyncio
 import hashlib
+import inspect
 import io
 import json
 from pathlib import Path
@@ -16,6 +17,26 @@ from API_Tools.llm_caller import pool_api_key
 from k2d_support import MANIFEST, ROOT, verify_knowledge
 from k2d_transport import ChatTransport
 from run_vs_ai import check_engine, resolve_base_url
+
+
+@pytest.mark.parametrize("override, expected", [(None, 1200), (90, 90)])
+def test_match_time_limit(monkeypatch, override, expected):
+    import run_vs_ai
+    from tools import run_experiment
+
+    assert inspect.signature(run_vs_ai.play).parameters["limit"].default == 1200
+    limits = []
+
+    def capture(**kwargs):
+        limits.append(kwargs["limit"])
+
+    monkeypatch.setattr(run_vs_ai, "play", capture)
+    monkeypatch.setattr(run_experiment, "play", capture)
+    args = [] if override is None else ["--limit", str(override)]
+    monkeypatch.setattr(sys, "argv", ["run_vs_ai.py", *args])
+    run_vs_ai.main()
+    run_experiment.main([] if override is None else ["--game-time-limit", str(override)])
+    assert limits == [expected, expected]
 
 
 def test_early_drain_is_pending_and_consumed_once():

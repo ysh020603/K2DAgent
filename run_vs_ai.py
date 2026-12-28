@@ -7,7 +7,7 @@ import time
 import traceback
 import math
 import json
-from k2d_support import ROOT, RACES, bootstrap, atomic, digest
+from k2d_support import DEFAULT_GAME_TIME_LIMIT, ROOT, RACES, bootstrap, atomic, digest
 from k2d_transport import MODEL
 
 # Importing SC2_Agent before bootstrap would bypass executor selection.
@@ -59,7 +59,8 @@ def create_agent(job, out, base_url=None):
 
 
 def play(*, race, enemy, out, map_name='AutomatonLE', difficulty='Medium', seed=261223,
-         interval=60., limit=1500, model=MODEL, base_url=None, check_only=False, variant='kb'):
+         interval=60., limit=DEFAULT_GAME_TIME_LIMIT, model=MODEL, base_url=None,
+         check_only=False, variant='kb'):
     if not math.isfinite(interval) or interval < 1 or limit <= 0:
         raise ValueError('Positive game durations required')
     out = Path(out).resolve()
@@ -141,7 +142,8 @@ def main():
     p.add_argument('--enemy-difficulty','--difficulty',dest='difficulty',default='Medium',
                    type=parse_difficulty)
     p.add_argument('--seed',type=int,default=261223)
-    p.add_argument('--limit',type=int,default=1500)
+    p.add_argument('--limit', type=int, default=DEFAULT_GAME_TIME_LIMIT,
+                   help='Declare a draw after this many game seconds (default: %(default)s)')
     p.add_argument('--decision-interval',dest='interval',type=float,default=60.)
     p.add_argument('--variant',choices=VARIANTS,default='kb')
     p.add_argument('--decision-model',dest='model',default=MODEL)

@@ -7,7 +7,7 @@ import time
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from k2d_support import RACES
+from k2d_support import DEFAULT_GAME_TIME_LIMIT, RACES
 from k2d_transport import MODEL
 from run_vs_ai import VARIANTS, play, parse_difficulty
 
@@ -29,7 +29,8 @@ def main(argv=None):
     p.add_argument('--decision-agent-mode',choices=['naive'],default='naive',
                    help='Legacy runtime flag. Use --variant to select retrieval.')
     p.add_argument('--decision-interval',type=float,default=60.)
-    p.add_argument('--game-time-limit',type=int,default=1500)
+    p.add_argument('--game-time-limit', type=int, default=DEFAULT_GAME_TIME_LIMIT,
+                   help='Declare a draw after this many game seconds (default: %(default)s)')
     p.add_argument('--enemy-difficulty',type=parse_difficulty,default='Medium')
     p.add_argument('--base-url')
     p.add_argument('--seed',type=int,default=261223)
